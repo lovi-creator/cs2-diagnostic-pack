@@ -1,0 +1,6 @@
+CS2_Diagnostic_Report_*/
+CS2_Diagnostic_Report_*.zip
+*.log
+*.tmp
+.DS_Store
+
